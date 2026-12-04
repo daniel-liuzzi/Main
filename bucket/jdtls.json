@@ -1,5 +1,5 @@
 {
-    "version": "1.64.0-202612022058",
+    "version": "1.64.0-202612022318",
     "description": "Java language server",
     "homepage": "https://projects.eclipse.org/projects/eclipse.jdt.ls",
     "license": "EPL-2.0",
@@ -7,8 +7,8 @@
         "JDK": "java/openjdk",
         "Python": "python"
     },
-    "url": "https://download.eclipse.org/jdtls/snapshots/jdt-language-server-1.64.0-202612022058.tar.gz",
-    "hash": "b35498220bbc576bd5e99e27d1caf61eb6fc25b4e6665c5f9bfef52f7a901682",
+    "url": "https://download.eclipse.org/jdtls/snapshots/jdt-language-server-1.64.0-202612022318.tar.gz",
+    "hash": "b0320fd46b88189a76accfdb67524616395b6481a05c3cc4d7590e5fe312865b",
     "installer": {
         "script": "shim (Get-Command 'python.exe').Source $global jdtls \"$dir\\bin\\jdtls\""
     },
