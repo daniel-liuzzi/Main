@@ -1,12 +1,12 @@
 {
-    "version": "3.279.0",
+    "version": "3.280.0",
     "description": "Create, deploy, and manage infrastructure on any cloud using any language.",
     "homepage": "https://www.pulumi.com",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://get.pulumi.com/releases/sdk/pulumi-v3.279.0-windows-x64.zip",
-            "hash": "cfecdfe63e7cbaf8b006bb53d185c0264c64ae226084b1d4927fd98df977a8b0"
+            "url": "https://get.pulumi.com/releases/sdk/pulumi-v3.280.0-windows-x64.zip",
+            "hash": "fa28892459e464947084328cf03c2565236700634bec1e8e1343e309356a8db6"
         }
     },
     "extract_dir": "Pulumi\\bin",
