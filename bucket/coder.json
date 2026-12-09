@@ -1,12 +1,12 @@
 {
-    "version": "2.39.5",
+    "version": "2.39.6",
     "description": "Creates remote development machines so your team can develop from anywhere.",
     "homepage": "https://coder.com/",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/coder/coder/releases/download/v2.39.5/coder_2.39.5_windows_amd64.zip",
-            "hash": "74123b4bb7e20eb9d92b09f803acb0cc995953ad07f9672651646ff833aefab9"
+            "url": "https://github.com/coder/coder/releases/download/v2.39.6/coder_2.39.6_windows_amd64.zip",
+            "hash": "11b00d0658ee9551c9688f8791490ff2e9f3aa67bb8c32bdd0aea2e30d71bd20"
         }
     },
     "bin": "coder.exe",
