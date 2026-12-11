@@ -1,13 +1,13 @@
 {
-    "version": "1.17.7",
+    "version": "1.17.8",
     "description": "Gopass Browser Bindings",
     "homepage": "https://www.gopass.pw/",
     "license": "MIT",
     "depends": "gopass",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gopasspw/gopass-jsonapi/releases/download/v1.17.7/gopass-jsonapi-1.17.7-windows-amd64.zip",
-            "hash": "9b26ba79517d0e36ebaffc47072a86e90a5b02ebfc69fb8cedd3d1dab99fee7e"
+            "url": "https://github.com/gopasspw/gopass-jsonapi/releases/download/v1.17.8/gopass-jsonapi-1.17.8-windows-amd64.zip",
+            "hash": "f7bb8c0985e132cce793e249a5077cfe047ad61465cd849acffd8c2cf79ecac0"
         }
     },
     "bin": "gopass-jsonapi.exe",
