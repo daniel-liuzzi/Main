@@ -1,5 +1,5 @@
 {
-    "version": "3.39.14",
+    "version": "3.39.15",
     "description": "Spend more time programming. One command for an instant, secure URL to your localhost server through any NAT or firewall.",
     "homepage": "https://ngrok.com/",
     "license": {
@@ -9,12 +9,12 @@
     "notes": "There are breaking changes in v3 of ngrok. For details, see: https://ngrok.com/docs/guides/upgrade-v2-v3. To stay on v2, install versions/ngrok2",
     "architecture": {
         "64bit": {
-            "url": "https://bin.equinox.io/a/keohpVssiDo/ngrok-v3-3.39.14-windows-amd64.zip",
-            "hash": "c202f101514c9a214053990953f9b62662da08d11e5b3affe98996d0b09b7029"
+            "url": "https://bin.equinox.io/a/9BfWwLzxUam/ngrok-v3-3.39.15-windows-amd64.zip",
+            "hash": "1c3b3c98ecbf78f3646842ccd610a7e299e158cb753180e68e3967dc12ce577e"
         },
         "32bit": {
-            "url": "https://bin.equinox.io/a/gapJYJbss4o/ngrok-v3-3.39.14-windows-386.zip",
-            "hash": "c3e4ff8fe8ce12d97863d072b7e76f073673dcfc781034f72b92e473083388e5"
+            "url": "https://bin.equinox.io/a/NYti5W7qxT/ngrok-v3-3.39.15-windows-386.zip",
+            "hash": "a48846096039657f39dc6fc047754533f8ac3ea4ce1ab470188d2ac5b4dbe09f"
         }
     },
     "bin": "ngrok.exe",
