@@ -1,5 +1,5 @@
 {
-    "version": "19.6.2",
+    "version": "19.7.0",
     "description": "Run your jobs and send the results back to GitLab",
     "homepage": "https://docs.gitlab.com/runner/",
     "license": "MIT",
@@ -16,12 +16,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gitlab-runner-downloads.s3.amazonaws.com/v19.6.2/binaries/gitlab-runner-windows-amd64.exe#/gitlab-runner.exe",
-            "hash": "be8195e5d8b7ea64420c244e63cdfebdb4ec48f4a125d8ddc336b45c9d4bd991"
+            "url": "https://gitlab-runner-downloads.s3.amazonaws.com/v19.7.0/binaries/gitlab-runner-windows-amd64.exe#/gitlab-runner.exe",
+            "hash": "77822bdcb1f6c53c4537548138a187cd0694a6d029f2d342b74db30588e5cfeb"
         },
         "32bit": {
-            "url": "https://gitlab-runner-downloads.s3.amazonaws.com/v19.6.2/binaries/gitlab-runner-windows-386.exe#/gitlab-runner.exe",
-            "hash": "4f7010ae6cc629ff627e0b132431983042f857a7599f9792da645fc5b20946d3"
+            "url": "https://gitlab-runner-downloads.s3.amazonaws.com/v19.7.0/binaries/gitlab-runner-windows-386.exe#/gitlab-runner.exe",
+            "hash": "a29473cecf763304e99a5723c418cd15b31397605fd4e2e4135743472a121426"
         }
     },
     "bin": "gitlab-runner.exe",
