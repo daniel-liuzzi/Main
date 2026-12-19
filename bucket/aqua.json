@@ -1,16 +1,16 @@
 {
-    "version": "2.66.2",
+    "version": "2.66.5",
     "description": "Declarative CLI version manager written in Go",
     "homepage": "https://aquaproj.github.io/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aquaproj/aqua/releases/download/v2.66.2/aqua_windows_amd64.zip",
-            "hash": "21a78b07f423b7e2094e7ff10737c4f8702c6dfcbd5f8876127635502fd1b270"
+            "url": "https://github.com/aquaproj/aqua/releases/download/v2.66.5/aqua_windows_amd64.zip",
+            "hash": "e8c24944afb537b7759e31d710d403f58db13380611cb27333898fde7a51f2b8"
         },
         "arm64": {
-            "url": "https://github.com/aquaproj/aqua/releases/download/v2.66.2/aqua_windows_amd64.zip",
-            "hash": "21a78b07f423b7e2094e7ff10737c4f8702c6dfcbd5f8876127635502fd1b270"
+            "url": "https://github.com/aquaproj/aqua/releases/download/v2.66.5/aqua_windows_amd64.zip",
+            "hash": "e8c24944afb537b7759e31d710d403f58db13380611cb27333898fde7a51f2b8"
         }
     },
     "bin": "aqua.exe",
